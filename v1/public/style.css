@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Mukta&family=Roboto:wght@400;700&family=Rubik&display=swap');
+body {
+    margin: 0px;
+    padding: 0px 30px;
+    font-family: "Mukta";
+    overflow: scroll;
+    background: #313131;
+}
+
+canvas {
+    box-shadow: -3px 2px 9px 6px black;
+    cursor: pointer;
+}
+
+.tools {
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+    position: sticky;
+}
+
+.tools .colorfield {
+    height: 40px;
+    width: 40px;
+    min-width: 40px;
+    min-height: 40px;
+    display: inline-block;
+    cursor: pointer;
+    box-sizing: border-box;
+    border-radius: 50%;
+    border: 2px solid white;
+    align-self: center;
+    margin: 10px 10px;
+}
+
+.tools .button {
+    align-self: center;
+    width: 100px;
+    height: 40px;
+    cursor: pointer;
+    border: 2px solid white;
+    background-color: #222;
+    font-weight: bold;
+    color: whitesmoke;
+    margin: 0 10px;
+}
+
+.colorPicker {
+    align-self: center;
+    margin: 0 10px;
+    height: 50px;
+}
+
+.pen-range {
+    align-self: center;
+    margin: 0 10px;
+}
