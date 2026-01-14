@@ -63,19 +63,19 @@ npm run dev
 ## Features
 
 ### Current Features (v1)
-- ✅ Real-time collaborative drawing
-- ✅ Multiple color selection
-- ✅ Adjustable brush width
-- ✅ Clear canvas
-- ✅ Undo functionality
-- ✅ Touch and mouse support
+-  Real-time collaborative drawing
+-  Multiple color selection
+-  Adjustable brush width
+-  Clear canvas
+-  Undo functionality
+-  Touch and mouse support
 
 ### Planned Features (v2)
-- 🚧 React TypeScript implementation
-- 🚧 Enhanced drawing tools
-- 🚧 User authentication
-- 🚧 Download whiteboard as image
-- 🚧 Video calling integration
+-  React TypeScript implementation
+-  Enhanced drawing tools
+-  User authentication
+-  Download whiteboard as image
+-  Video calling integration
 
 ## Technology Stack
 
