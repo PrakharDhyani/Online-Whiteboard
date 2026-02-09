@@ -1,10 +1,9 @@
 import './App.css'
+import WhiteboardContainer from './components/WhiteboardContainer/WhiteboardContainer';
 
 function App(): JSX.Element {
   return (
-    <div>
-      Online Whiteboard v2
-    </div>
+    <WhiteboardContainer />
   );
 }
 
