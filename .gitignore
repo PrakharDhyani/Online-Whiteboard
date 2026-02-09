@@ -3,6 +3,7 @@ GIT_COMMANDS_EXPLAINED.md
 
 # Testing Documentation (local only)
 SERVER_TESTING_PROCESS.md
+CLIENT_PLANNING.md
 
 # Dependencies
 node_modules/
